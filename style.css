@@ -1,0 +1,28 @@
+body {
+    background-color: #b9bba8;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 15px;;
+    background-color: #2a3723;
+}
+
+nav a {
+  color: #ffffff;             
+  text-decoration: none;       
+  font-family: sans-serif;
+}
+nav a:hover {
+  color: #b9bba8;          
+}
+
+#home {
+    display: flex;
+    justify-content: space-between;
+}
+
