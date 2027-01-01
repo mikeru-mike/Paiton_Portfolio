@@ -200,3 +200,54 @@ section#skills {
 
 .skill-cards .icon { width: 32px; height: 32px; background: none; }
 .skill-cards img { display: block; width: 32px; height: 32px; object-fit: contain; }
+
+section#about {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 80px;
+}
+
+#about > div.about-intro { grid-column: 1; }
+#about > div.about-details { grid-column: 2; }
+
+#about h2 {
+    margin-bottom: 16px;
+    color: var(--green);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.about-details h3:first-child { margin-top: 0; }
+
+@media (max-width: 700px) {
+    section#about { grid-template-columns: 1fr; }
+    #about > div.about-details { grid-column: 1; margin-top: 32px; }
+}
+
+section:not(#home) h2 {
+    font-weight: 700;
+}
+
+/* Skills animation */
+.skill-cards li {
+    border: 2px solid transparent;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-cards li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(15, 11, 9, 0.4);
+    border-color: var(--copper);
+}
+
+.skill-cards img {
+    transition: transform 0.25s ease;
+}
+
+.skill-cards li:hover img {
+    transform: scale(1.15s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-cards li,
+    .skill-cards img { transition: none; }
+}
